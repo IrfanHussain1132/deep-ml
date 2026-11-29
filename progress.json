@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T12:51:26.436Z",
+  "generated_at": "2026-11-29T09:05:01.842Z",
   "items": {
     "problem:4": {
       "kind": "problem",
@@ -213,6 +213,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-11-26T12:51:26.905Z",
       "last_pushed_at": "2026-11-26T12:51:26.905Z"
+    },
+    "math:410": {
+      "kind": "math",
+      "id": "410",
+      "title": "Woodbury, Sherman-Morrison and the Matrix Determinant Lemma",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/410",
+      "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
+      "first_solved_at": "2026-11-29T09:05:01.913Z",
+      "last_pushed_at": "2026-11-29T09:05:01.913Z"
     }
   }
 }
